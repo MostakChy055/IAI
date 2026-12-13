@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Form Filler",
+  "version": "1.0.0",
+  "description": "Review and fill forms using a locally stored profile.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "webNavigation"
+  ],
+  "optional_host_permissions": [
+    "https://*/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Form Filler"
+  },
+  "options_page": "options.html"
+}

@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Form Filler</title><link rel="stylesheet" href="style.css"></head>
+<body class="popup"><main class="popup-shell">
+  <header class="popup-header"><div class="popup-heading"><div><span class="eyebrow">YOUR PROFILE, READY TO GO</span><h1>Form Filler</h1><p id="site" class="site-name">Current page</p></div><span class="brand-mark" aria-hidden="true">✓</span></div>
+    <div class="popup-actions"><button id="scan">Scan form</button><button id="settings" class="secondary">Profile settings</button><button id="draft" class="secondary">Write a draft</button><button id="capture" class="secondary">Save filled answers</button><button id="responsibilities" class="secondary">Job responsibilities</button></div>
+  </header>
+  <div class="popup-content"><p class="notice">Fill with your saved profile, or save answers from a completed form. Review answers before submitting.</p><p id="status" class="status" role="status"></p><button id="allowFrames" class="secondary hidden">Allow access to embedded forms</button><div id="results"></div><div id="importControls" class="hidden"><button id="saveAnswers">Save selected answers</button></div><div id="jobControls" class="hidden"><label for="jobText">Extracted responsibilities</label><textarea id="jobText" rows="10"></textarea><button id="copyJob" class="secondary">Copy responsibilities</button></div></div>
+  <footer id="controls" class="popup-footer hidden"><label class="check"><input id="overwrite" type="checkbox"> Replace existing answers</label><div class="popup-footer-actions"><button id="fill">Fill selected</button><button id="remember" class="secondary">Remember selections</button></div></footer>
+</main><script src="common.js"></script><script src="popup.js"></script></body></html>
